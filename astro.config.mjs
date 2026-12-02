@@ -5,7 +5,7 @@ import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
 	site: "https://vivtec-net.github.io",
-	base: "/inkfish.co.za",
+	base: "/inkfish",
 	trailingSlash: "always",
 	integrations: [mdx(), sitemap()],
 });
